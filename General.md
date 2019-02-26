@@ -1,1 +1,1 @@
-Welcome to the Architecture wiki!
+### Welcome to the Architecture wiki!
